@@ -1,283 +1,478 @@
+
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Florence Tinevimbo Chigwida | Portfolio</title>
-    <link rel="stylesheet" href="style.css" />
-  </head>
-  <body>
-    <style>
-/* ====== COLOR VARIABLES ====== */
-:root {
-    --dark-blue: #0A192F;
-    --navy: #1E1E2F;
-    --white: #FFFFFF;
-    --text-gray: #333333;
-    --accent: #FFB400; /* Gold accent */
-}
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of Florence Tinevimbo Chigwida, Computer Science and Artificial Intelligence student specialising in AI, machine learning and software development.">
+  <title>Florence Tinevimbo Chigwida | AI & Software Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
 
-/* ====== GLOBAL STYLES ====== */
-body {
-    font-family: "Poppins", sans-serif;
-    margin: 0;
-    background-color: var(--white);
-    color: var(--text-gray);
-    line-height: 1.6;
-}
+<body>
 
-/* ====== HEADER ====== */
-header {
-    background-color: var(--navy);
-    color: var(--white);
-    text-align: center;
-    padding: 2rem 1rem;
-}
+<header class="header">
+  <nav class="nav container">
+    <a href="#home" class="logo">FC.</a>
 
-header nav {
-    margin-top: 1rem;
-}
+    <div class="nav-links">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+</header>
 
-header nav a {
-    color: var(--white);
-    margin: 0 15px;
-    text-decoration: none;
-    font-weight: 500;
-    transition: color 0.2s ease;
-}
+<main>
 
-header nav a:hover {
-    color: var(--accent);
-}
+  <!-- HERO -->
+  <section id="home" class="hero">
+    <div class="container hero-content">
+      <p class="eyebrow">COMPUTER SCIENCE & ARTIFICIAL INTELLIGENCE</p>
 
-/* ====== HERO SECTION ====== */
-.section {
-    padding: 3rem 1rem;
-    text-align: center;
-}
+      <h1>Florence Tinevimbo <span>Chigwida</span></h1>
 
-.profile-pic {
-    width: 150px;
-    border-radius: 50%;
-    margin-bottom: 1rem;
-    border: 3px solid var(--white);
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
-}
+      <h2>Building intelligent systems through AI, data and software engineering.</h2>
 
-/* ====== PROJECT GRID ====== */
-.project-grid {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    grid-template-rows: repeat(2, auto);
-    gap: 1.5rem;
-    margin-top: 2rem;
-}
+      <p class="hero-description">
+        Final-year Computer Science with Artificial Intelligence student
+        at the University of Nottingham Malaysia, interested in machine
+        learning, computer vision, predictive modelling and software development.
+      </p>
 
-.project-card {
-    background-color: var(--dark-blue);
-    color: var(--white);
-    padding: 1.5rem;
-    border-radius: 10px;
-    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
-    transition: transform 0.3s ease, box-shadow 0.3s ease;
-}
-
-.project-card:hover {
-    transform: translateY(-6px);
-    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25);
-}
-
-.project-card h3 {
-    margin-top: 0;
-    color: var(--accent);
-}
-
-.project-card p {
-    margin-bottom: 0.5rem;
-}
-
-/* ====== FOOTER ====== */
-footer {
-    text-align: center;
-    padding: 1rem;
-    background-color: var(--navy);
-    color: var(--white);
-    font-size: 0.9rem;
-}
-
-/* ====== RESPONSIVE DESIGN ====== */
-@media (max-width: 900px) {
-    .project-grid {
-        grid-template-columns: repeat(2, 1fr);
-        grid-template-rows: auto;
-    }
-}
-
-@media (max-width: 600px) {
-    .project-grid {
-        grid-template-columns: 1fr;
-    }
-}
-
-    </style>
-    <header>
-      <div class="container">
-        <h1>Florence Tinevimbo Chigwida</h1>
-        <p>
-          Computer Science with AI Student |Aspiring AI Engineer| Web Developer
-        </p>
-        <nav>
-          <a href="#about">About</a>
-          <a href="#projects">Projects</a>
-          <a href="#contact">Contact</a>
-        </nav>
+      <div class="hero-buttons">
+        <a href="#projects" class="btn btn-primary">Explore My Work</a>
+        <a href="Florence_Chigwida_CV.pdf"
+           class="btn btn-outline" target="_blank">View CV</a>
       </div>
-    </header>
 
-    <section id="about" class="section">
-      <div class="container">
-        <img
-          src="profile.JPG"
-          alt="Florence Profile"
-          class="profile-pic"
-        />
-        <h2>About Me</h2>
-        <p>
-        I’m Florence Tinevimbo Chigwida, a final-year Computer Science with Artificial Intelligence
-          student at the University of Nottingham, with a strong interest in 
-          artificial intelligence, computer vision, data-driven problem solving, and software 
-          development
-        </p>
-
-        <p>
-        I enjoy building practical technology solutions that apply AI to real-world problems. My experience includes machine learning, deep learning, computer vision, web development, data analysis, and software engineering, with projects ranging from AI-powered sales forecasting and medical image segmentation to 3D computer vision for agricultural applications.
-
-I’m currently working on research involving interpretable deep learning for poultry behaviour analysis, exploring how 
-          computer vision and explainable AI can be used to identify and understand behaviours
-          such as feeding, walking, and drinking. I have also worked on estimating the mass of 
-          oil palm Fresh Fruit Bunches using RGB-D data, object detection, 
-          3D point-cloud reconstruction, and volume-based estimation.
-        </p>
-
-        <p>
-Beyond technology, I enjoy reading novels, exploring new places, and learning about different cultures. These experiences continue to inspire my curiosity, creativity,
-          and interest in developing technology that has meaningful real-world impact.
-        </p>
+      <div class="hero-meta">
+        <span>Kuala Lumpur, Malaysia</span>
+        <span>Graduating May 2027</span>
+        <span>Open to relocation</span>
       </div>
-    </section>
+    </div>
+  </section>
 
-    <section id="projects" class="section">
-      <div class="container">
-        <h2>My Projects</h2>
-        <div class="project-grid">
-            <div class="project-card">
-            <h3>Interpretable Poultry Behaviour Analysis</h3>
-            <p>
-             Computer vision system for tracking individual chickens and classifying behaviours such as feeding, walking, resting, and drinking, with interpretable deep learning to explain model predictions.
-            </p>
-            <a href="https://github.com/Tinevimbo621/Interpretable-Poultry-Behaviour-Analysis" target="_blank"
-              >View on GitHub</a
-            >
-          </div>
-             <div class="project-card">
-            <h3>Deep Learning FFB Mass Prediction System </h3>
-            <p>
-              A computer vision system for estimating the mass of oil palm Fresh Fruit Bunches (FFBs) from RGB-D data, using 3D point-cloud reconstruction and volume-based estimation.
-            </p>
-            <a href="https://github.com/Tinevimbo621/ffb-detection" target="_blank"
-              >View on GitHub</a
-            >
-          </div>
-          <div class="project-card">
-            <h3>AI-Powered Sales Forecasting</h3>
-            <p>
-              Machine learning solution for Kommunity Brew to automate sales
-              prediction and enhance efficiency.
-            </p>
-            <a href="https://github.com/Tinevimbo621/Portfolio" target="_blank"
-              >View on GitHub</a
-            >
-          </div>
-           <div class="project-card">
-            <h3>Automated Pro-Myelocyte Segmentation from Blood Smear Images</h3>
-            <p>
-              Developed an image processing pipeline to segment pro-myelocytes (PMYs) from their surrounding background in microscopic blood smear images. The pipeline combines image preprocessing, colour enhancement, thresholding and morphological operations to produce segmented cell regions suitable for downstream blood-cell classification
-            </p>
-            <a href="https://github.com/Tinevimbo621/Automated-Pro-Myelocyte-Segmentation-from-Blood-Smear-Images" target="_blank"
-              >View on GitHub</a
-            >
-          </div>
-          <div class="project-card">
-            <h3>Earthwave Construction Website</h3>
-            <p>
-              Responsive corporate website built with HTML, CSS, JavaScript, and
-              PHP.
-            </p>
-            <a href="https://tinevimbo621.github.io/Earthwave/" target="_blank"
-              >View on GitHub</a
-            >
-          </div>
+  <!-- ABOUT -->
+  <section id="about" class="section">
+    <div class="container">
+      <p class="eyebrow">GET TO KNOW ME</p>
+      <h2 class="section-title">About Me</h2>
 
-          <div class="project-card">
-            <h3>Tetris Game</h3>
-            <p>
-              Playable Tetris Game in Java using OOP principles and real-time logic
-            </p>
-            <a href="https://github.com/Tinevimbo621/CW2025-master.git" target="_blank"
-              >View on GitHub</a
-            >
-          </div>
-         
-          <div class="project-card">
-            <h3>Networked Socket Programming System </h3>
-            <p>
-              Client–Server communication system.
-            </p>
-            <a href="https://github.com/Tinevimbo621/Socket-Programming" target="_blank"
-              >View on GitHub</a
-            >
-          </div>
-       
+      <div class="about-grid">
+        <div class="about-image">
+          <img src="profile.JPG"
+               alt="Florence Tinevimbo Chigwida">
+        </div>
+
+        <div class="about-text">
+          <h3>Computer Science student passionate about practical AI.</h3>
+
+          <p>
+            I am a final-year BSc (Hons) Computer Science with Artificial
+            Intelligence student at the University of Nottingham Malaysia,
+            graduating in May 2027.
+          </p>
+
+          <p>
+            My interests lie in artificial intelligence, machine learning,
+            computer vision, data-driven problem solving and software
+            engineering. I enjoy developing practical systems that apply
+            computational techniques to real-world challenges.
+          </p>
+
+          <p>
+            During my AI Research Internship at the University of Nottingham
+            Malaysia, I developed an end-to-end deep learning pipeline for
+            poultry behaviour analysis, combining object detection,
+            multi-object tracking and temporal behaviour classification.
+            The system achieved 91.91% test accuracy.
+          </p>
+
+          <p>
+            I am currently developing my final-year project on forecasting
+            forest canopy height using multi-temporal satellite data and
+            integrating predictive outputs into a prototype Forestry Digital Twin.
+          </p>
+
+          <p>
+            Beyond technology, I serve as Chief of Operations at Nott A Shop,
+            where I coordinate a team of nine staff and oversee daily business
+            operations. This has strengthened my leadership, organisation
+            and problem-solving skills.
+          </p>
+
+          <a href="https://www.linkedin.com/in/florence-chigwida-b25134333"
+             target="_blank" rel="noopener noreferrer"
+             class="text-link">Connect with me on LinkedIn →</a>
         </div>
       </div>
-    </section>
+    </div>
+  </section>
 
-    <section id="contact" class="section">
-      <div class="container">
-        <h2>Contact Me</h2>
-        <p>florencechigwida10@gmail.com</p>
-        <p>
-          
-          <a
-            href="https://www.linkedin.com/in/florence-chigwida-b25134333"
-            target="_blank"
-            >LinkedIn</a
-          >
-        </p>
-        <p>
-          
-          <a href="https://github.com/Tinevimbo621" target="_blank">GitHub</a>
+  <!-- SKILLS -->
+  <section id="skills" class="section section-alt">
+    <div class="container">
+      <p class="eyebrow">WHAT I WORK WITH</p>
+      <h2 class="section-title">Technical Skills</h2>
+
+      <div class="skills-grid">
+        <div class="skill-card">
+          <h3>Programming</h3>
+          <p>Python · Java · C · SQL · JavaScript · Haskell</p>
+        </div>
+
+        <div class="skill-card">
+          <h3>AI & Machine Learning</h3>
+          <p>PyTorch · Scikit-learn · YOLOv8 · CNN-LSTM · Grad-CAM</p>
+        </div>
+
+        <div class="skill-card">
+          <h3>Data & Computer Vision</h3>
+          <p>OpenCV · Pandas · NumPy · Image Processing · Feature Engineering</p>
+        </div>
+
+        <div class="skill-card">
+          <h3>Software Development</h3>
+          <p>Flask · PHP · HTML · CSS · JavaFX</p>
+        </div>
+
+        <div class="skill-card">
+          <h3>Systems & Networking</h3>
+          <p>TCP/IP · Socket Programming · Data Structures · Memory Management</p>
+        </div>
+
+        <div class="skill-card">
+          <h3>Tools</h3>
+          <p>Git · GitHub · Intel RealSense SDK</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section id="experience" class="section">
+    <div class="container">
+      <p class="eyebrow">MY PROFESSIONAL JOURNEY</p>
+      <h2 class="section-title">Experience</h2>
+
+      <div class="experience-list">
+
+        <article class="experience-card">
+          <div class="experience-heading">
+            <div>
+              <h3>AI Research Intern</h3>
+              <p class="organisation">University of Nottingham Malaysia</p>
+            </div>
+            <span class="date">Jun – Sep 2026</span>
+          </div>
+
+          <ul>
+            <li>Developed an end-to-end Python and PyTorch pipeline combining YOLOv8 detection, ByteTrack tracking and CNN-LSTM classification.</li>
+            <li>Achieved 91.91% test accuracy in recognising five poultry behaviours.</li>
+            <li>Optimised tracking parameters, reducing fragmented or unusable tracks from 50.9% to 23.7%.</li>
+            <li>Applied Grad-CAM to investigate model predictions and identify shortcut-learning behaviour.</li>
+          </ul>
+        </article>
+
+        <article class="experience-card">
+          <div class="experience-heading">
+            <div>
+              <h3>Chief of Operations</h3>
+              <p class="organisation">Nott A Shop, University of Nottingham Malaysia</p>
+            </div>
+            <span class="date">Sep 2024 – Present</span>
+          </div>
+
+          <ul>
+            <li>Lead a team of nine staff, coordinating shift schedules and daily operations.</li>
+            <li>Oversee staffing, inventory, stock control, sales and financial reporting.</li>
+            <li>Support efficient operations and resolve day-to-day operational issues.</li>
+          </ul>
+        </article>
+
+        <article class="experience-card">
+          <div class="experience-heading">
+            <div>
+              <h3>Freelance Web Developer</h3>
+              <p class="organisation">Earthwave Construction Company</p>
+            </div>
+            <span class="date">Aug 2025</span>
+          </div>
+
+          <ul>
+            <li>Designed and deployed a responsive corporate website using HTML, CSS, JavaScript and PHP.</li>
+            <li>Implemented an enquiry form and interactive features based on client requirements.</li>
+          </ul>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="section section-alt">
+    <div class="container">
+      <p class="eyebrow">SELECTED TECHNICAL WORK</p>
+      <h2 class="section-title">Featured Projects</h2>
+
+      <p class="section-intro">
+        A selection of academic, research and software development projects
+        demonstrating my experience in machine learning, computer vision,
+        predictive modelling and application development.
+      </p>
+
+      <div class="project-grid">
+
+        <!-- FYP -->
+        <article class="project-card featured">
+          <div class="project-top">
+            <span class="project-category">FINAL YEAR PROJECT</span>
+            <span class="status">In Progress</span>
+          </div>
+
+          <h3>Forestry Digital Twin: Canopy-Height Forecasting</h3>
+
+          <p>
+            Developing a one-year-ahead forest canopy-height forecasting
+            workflow using multi-temporal satellite data. The project
+            investigates temporal forecasting models and integrates
+            predictive outputs and uncertainty information into a prototype
+            Forestry Digital Twin.
+          </p>
+
+          <div class="tags">
+            <span>Python</span><span>Machine Learning</span>
+            <span>Satellite Data</span><span>Forecasting</span>
+          </div>
+
+          <span class="project-note">Research project · University of Nottingham</span>
+        </article>
+
+        <!-- POULTRY -->
+        <article class="project-card">
+          <span class="project-category">AI RESEARCH</span>
+
+          <h3>Interpretable Poultry Behaviour Analysis</h3>
+
+          <p>
+            Developed a multi-animal video analysis pipeline to detect,
+            track and classify five chicken behaviours. Combined object
+            detection, multi-object tracking and CNN-LSTM classification
+            with Grad-CAM for model interpretation.
+          </p>
+
+          <div class="project-result">91.91% test accuracy</div>
+
+          <div class="tags">
+            <span>Python</span><span>PyTorch</span>
+            <span>YOLOv8</span><span>ByteTrack</span><span>Grad-CAM</span>
+          </div>
+
+          <a href="https://github.com/Tinevimbo621/Interpretable-Poultry-Behaviour-Analysis"
+             target="_blank" rel="noopener noreferrer">View on GitHub →</a>
+        </article>
+
+        <!-- FFB -->
+        <article class="project-card">
+          <span class="project-category">COMPUTER VISION</span>
+
+          <h3>Fresh Fruit Bunch Mass Prediction</h3>
+
+          <p>
+            Built a computer vision system to estimate oil palm Fresh Fruit
+            Bunch mass from RGB-D data using YOLOv8 segmentation, depth
+            information, 3D point clouds and ellipsoid-volume approximations.
+            Integrated the pipeline into a Flask frontend.
+          </p>
+
+          <div class="project-result">Approximately 73% average accuracy</div>
+
+          <div class="tags">
+            <span>Python</span><span>YOLOv8</span>
+            <span>OpenCV</span><span>RealSense</span><span>Flask</span>
+          </div>
+
+          <a href="https://github.com/Tinevimbo621/ffb-detection"
+             target="_blank" rel="noopener noreferrer">View on GitHub →</a>
+        </article>
+
+        <!-- SALES -->
+        <article class="project-card">
+          <span class="project-category">PREDICTIVE ANALYTICS</span>
+
+          <h3>Machine Learning Demand Forecasting</h3>
+
+          <p>
+            Developed a Python-based sales demand forecasting system
+            using historical sales data. Cleaned inconsistent datasets,
+            engineered modelling features and analysed demand patterns
+            to support inventory planning.
+          </p>
+
+          <div class="tags">
+            <span>Python</span><span>Pandas</span>
+            <span>NumPy</span><span>Machine Learning</span>
+          </div>
+
+          <a href="https://github.com/Tinevimbo621/Portfolio"
+             target="_blank" rel="noopener noreferrer">View Project →</a>
+        </article>
+
+        <!-- BLOOD -->
+        <article class="project-card">
+          <span class="project-category">IMAGE PROCESSING</span>
+
+          <h3>Automated Pro-Myelocyte Segmentation</h3>
+
+          <p>
+            Developed a six-stage image-processing pipeline for
+            segmenting pro-myelocytes from microscopic blood smear images.
+            Evaluated performance across 16,117 samples and 11 cell classes.
+          </p>
+
+          <div class="project-result">0.778 Macro IoU · 0.818 Macro Dice</div>
+
+          <div class="tags">
+            <span>Python</span><span>OpenCV</span>
+            <span>CLAHE</span><span>GrabCut</span><span>DINOv2</span>
+          </div>
+
+          <a href="https://github.com/Tinevimbo621/Automated-Pro-Myelocyte-Segmentation-from-Blood-Smear-Images"
+             target="_blank" rel="noopener noreferrer">View on GitHub →</a>
+        </article>
+
+        <!-- EARTHWAVE -->
+        <article class="project-card">
+          <span class="project-category">WEB DEVELOPMENT</span>
+
+          <h3>Earthwave Construction Website</h3>
+
+          <p>
+            Designed and deployed a responsive corporate website,
+            including a PHP-based enquiry form and interactive
+            functionality tailored to client requirements.
+          </p>
+
+          <div class="tags">
+            <span>HTML</span><span>CSS</span>
+            <span>JavaScript</span><span>PHP</span>
+          </div>
+
+          <a href="https://tinevimbo621.github.io/Earthwave/"
+             target="_blank" rel="noopener noreferrer">View Live Website →</a>
+        </article>
+
+        <!-- TETRIS -->
+        <article class="project-card">
+          <span class="project-category">SOFTWARE ENGINEERING</span>
+
+          <h3>TetrisJFX</h3>
+
+          <p>
+            Developed a Tetris-style game using object-oriented
+            programming and JavaFX. Implemented movement, rotation,
+            collision handling, row clearing, scoring and real-time
+            interface updates.
+          </p>
+
+          <div class="tags">
+            <span>Java</span><span>JavaFX</span>
+            <span>FXML</span><span>OOP</span>
+          </div>
+
+          <a href="https://github.com/Tinevimbo621/CW2025-master"
+             target="_blank" rel="noopener noreferrer">View on GitHub →</a>
+        </article>
+
+        <!-- SOCKET -->
+        <article class="project-card">
+          <span class="project-category">NETWORKING</span>
+
+          <h3>Networked Socket Programming System</h3>
+
+          <p>
+            Developed a client-server communication system to explore
+            network communication and socket programming concepts.
+          </p>
+
+          <div class="tags">
+            <span>Networking</span><span>TCP/IP</span>
+            <span>Socket Programming</span>
+          </div>
+
+          <a href="https://github.com/Tinevimbo621/Socket-Programming"
+             target="_blank" rel="noopener noreferrer">View on GitHub →</a>
+        </article>
+
+      </div>
+
+      <div class="github-more">
+        <a href="https://github.com/Tinevimbo621"
+           target="_blank" rel="noopener noreferrer"
+           class="btn btn-outline">Explore More on GitHub →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section id="education" class="section">
+    <div class="container">
+      <p class="eyebrow">ACADEMIC BACKGROUND</p>
+      <h2 class="section-title">Education</h2>
+
+      <div class="education-card">
+        <h3>BSc (Hons) Computer Science with Artificial Intelligence</h3>
+        <p>University of Nottingham Malaysia</p>
+        <span>Expected Graduation: May 2027</span>
+        <p class="education-detail">
+          Relevant modules: Machine Learning, Artificial Intelligence,
+          Computer Vision, Algorithms and Data Structures,
+          Software Engineering and Developing Maintainable Software.
         </p>
       </div>
-    </section>
 
-    <footer>
-      <p>© 2025 Florence Tinevimbo Chigwida</p>
-    </footer>
+      <div class="education-card">
+        <h3>Cambridge A-Levels</h3>
+        <p>Dominican Convent High School</p>
+        <span>2023</span>
+      </div>
+    </div>
+  </section>
 
-    <script src="script.js"></script>
-  </body>
+  <!-- CONTACT -->
+  <section id="contact" class="section contact-section">
+    <div class="container">
+      <p class="eyebrow">LET'S CONNECT</p>
+      <h2 class="section-title">Interested in working together?</h2>
+
+      <p>
+        I am looking forward to graduate opportunities in AI,
+        software engineering, data and technology.
+      </p>
+
+      <a href="mailto:florencechigwida10@gmail.com"
+         class="btn btn-primary">Get in Touch</a>
+
+      <div class="contact-links">
+        <a href="mailto:florencechigwida10@gmail.com">Email</a>
+        <a href="https://www.linkedin.com/in/florence-chigwida-b25134333"
+           target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://github.com/Tinevimbo621"
+           target="_blank" rel="noopener noreferrer">GitHub</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <p>© 2026 Florence Tinevimbo Chigwida</p>
+  <p>Built with HTML and CSS</p>
+</footer>
+
+</body>
 </html>
-
-
-
-
-
-
-
-
-
-
-
-
-
